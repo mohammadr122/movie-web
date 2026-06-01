@@ -1,0 +1,253 @@
+.profilePage{
+    width: 100%;
+    min-height: calc(100% - 100px);
+    max-height: calc(100% - 100px);
+    background-color: var(--eleman-color);
+    border-radius: 15px;
+    border: 1px solid var(--border-color);
+    overflow-y: auto;
+    margin-top: 10px;
+}
+.profilePage::-webkit-scrollbar{
+    display: none;
+}
+.userAvatarContainer{
+    width: 100%;
+    /* height: 45%; */
+    min-height: 300px;
+    max-height: 300px;
+    /* background-color: red; */
+    background-image: url("../../../public/images/700x1776980975.jpeg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: end;
+    padding: 0 0 0 50px ;
+}
+.userAvatar{
+    height: 250;
+    aspect-ratio: 1/1;
+    background: var(--eleman-color);
+    border-radius: 50%;
+    border: 1px solid var(--border-color);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+.image{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.userInfo{
+    width: 100%;
+    min-height: calc(100% - 300px);
+    /* background-color: blue; */
+    max-height: auto;
+    display: grid ;
+    grid-template-columns: 1fr 1fr;
+    gap: 5px;
+    padding: 20px 0;
+} 
+.information{
+    width: 100%;
+    height: 100%;
+    /* background-color: gray; */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+.infoContainer{
+    width: 95%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: center;
+    gap: 5px;
+    /* background-color: rgb(55, 30, 72); */
+}
+.infoValue{
+    width: 100%;
+    height: 45px;
+    background-color: var(--main-color);
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    border-radius: 5px;
+    border: 1px solid var(--border-color);
+    padding: 0 5px;
+}
+.updateBtn{
+    background-color: var(--light-color);
+    /* font-size: 20px; */
+    color: var(--text-color);
+    font-weight: bold;
+    font-family: var(--vazir-font);
+}
+.modal{
+    width: 100%;
+    height: 100vh;
+    position: fixed;
+    top: 0;
+    left: 0;
+    /* background-color: pink; */
+}
+.modalScreen{
+    width: 100%;
+    height: 100%;
+    background: #0000006a;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.closeModalBtn{
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    width: 60px;
+    height: 60px;
+    font-size: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(128, 128, 128, 0);
+    border: none;
+    color: var(--text-color);
+}
+.modalForm{
+    min-width: 500px;
+    min-height: 250px;
+    border-radius: 10px;
+    border: 1px solid  var(--border-color);
+    background-color: var(--eleman-color);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px 0; 
+}
+.input{
+    width: 95%;
+    height: 40px;
+    background-color: var(--main-color);
+    border: 1px solid var(--border-color);
+    border-radius: 5px;
+    padding: 0 10px;
+    color: var(--text-color);
+    font-family: var(--vazir-font);
+}
+.btns{
+    width: 95%;
+    display: flex;
+    align-items: center;
+    justify-content: end;
+    gap: 10px;
+    /* background-color: red; */
+}
+.editbtn ,.canselBtn{
+    width: auto;
+    height: 40px;
+    padding: 0 20px; 
+    border: none;
+    border-radius: 5px;
+    font-family: var(--vazir-font);
+    color: var(--text-color);
+    transition: all 0.25s;
+}
+.editbtn{
+    background-color: var(--success-color);
+}
+.canselBtn{
+    background-color: var(--danger-color);
+}
+.editbtn:hover{
+    box-shadow: 0px 0px 50px rgb(0, 255, 0);
+    transform: scale(1.068);
+}
+.canselBtn:hover{
+    box-shadow: 0px 0px 50px rgb(246, 0, 0);
+
+    transform: scale(1.068);
+}
+.checkBox{
+    width: 95%;
+    height: 50px;
+    /* background-color: hotpink; */
+    gap: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: start;
+}
+
+.checkBox{
+    width: 95%;
+    height: 30px;
+    /* background-color: gray; */
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    gap: 10px;
+}
+.checkBoxLabel{
+    width: 60px;
+    height: 30px;
+    border-radius: 15px;
+    background-color: var(--main-color);
+    /* background-color: #fff; */
+    position: relative;
+    display: flex;
+    align-items: center;
+    border: 0.5px solid var(--border-color);
+}
+.checkBoxLabel input{
+    display: none;
+}
+.checkBoxSpan{
+    position: absolute;
+    width: 25px;
+    height: 25px;
+    right: 2px;
+    border-radius: 50%;
+    background-color: var(--eleman-color);
+    transition: all 0.5s;
+}
+.checkBoxLabel input:checked + .checkBoxSpan{
+    background-color: var(--light-color);
+    right: 30px;
+}
+.fileInput{
+    padding: 0;
+}
+.fileInput::-webkit-file-upload-button{
+    height: 100%;
+    background-color: var(--light-color);
+    border: none;
+}
+
+@media (max-width: 768px) {
+    .userInfo{
+        grid-template-columns: 1fr;
+    }
+    .userAvatarContainer{
+        padding: 0 0 0 15px;
+    }
+}
+
+@media (max-width: 550px) {
+    .modalForm{
+        min-width: 450px;
+    }
+}
+
+@media (max-width: 480px) {
+    .modalForm{
+        min-width: 350px;
+    }
+}

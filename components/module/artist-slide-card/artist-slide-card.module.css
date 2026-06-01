@@ -1,0 +1,43 @@
+.artistSlideCard{
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    background-color: var(--eleman-color);
+    border: 1px solid var(--border-color);
+    display: flex;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+}
+.loading{
+    width: 10px;
+    height: 70px;
+    background-color: gray;
+    animation: loading 1s infinite ;
+    position: absolute;
+    left: 0;
+    top: 0;
+    filter: blur(17px);
+}
+.link{
+    border-radius: 50%;
+    width: 90px;
+    height: 90px;
+    /* background-color: red; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.image{
+    width: 90px;
+    height: 90px;
+    object-fit: cover;
+}
+@keyframes loading {
+    0%{
+        transform: translateX(0px);
+    }
+    100%{
+        transform: translateX(70px);
+    }
+}

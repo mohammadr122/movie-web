@@ -1,0 +1,95 @@
+.sideBar{
+    width: 100%;
+    /* min-width; */
+    height: 100%;
+    background-color: var(--eleman-color);
+    border-radius: 15px;
+    border: 1px solid var(--border-color);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 0 10px;
+    position: relative;
+    overflow: hidden;
+}
+.animate{
+    width: 50px;
+    height: 100%;
+    background-color: gray;
+    position: absolute;
+    left: 0px;
+    filter: blur(50px);
+    animation: loading 1.3s infinite}
+.sideBarLogo{
+    width: 100%;
+    border-bottom: 1px solid var(--border-color);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 0; 
+}
+.servises{
+    width: 100%;
+    min-height: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    padding: 20px 0;
+    border-bottom: 1px solid var(--border-color);
+    gap: 10px;
+}
+.servise{
+    width: 100%;
+    height: 50px;
+    /* list-style: none; */
+    /* background-color: red; */
+    text-decoration: none;
+    color: var(--text-color);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    transition: all 0.5s;
+    font-size: 20px;
+}
+.servise:hover{
+    background-color: var(--light-color);
+    color: #000;
+} 
+.logOut{
+    width: 100%;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 10px;
+}
+.logoutBtn{
+    width: 100%;
+    height: 100%;
+    border-radius: 10px;
+    border: none;
+    font-size: 20px;
+    font-family: var( --vazir-font);
+    display: grid;
+    align-items: center;
+    justify-content: center;
+    background-color: inherit;
+    color: var(--text-color);
+    transition: all 0.5s ;
+}
+.logoutBtn:hover{
+    background-color: var(--danger-color);
+}
+.active{
+    background-color: var(--light-color);
+    color: #000;
+}
+@keyframes loading {
+    0%{
+        left: 0%;
+    }100%{
+        left: 100%;
+    }
+}

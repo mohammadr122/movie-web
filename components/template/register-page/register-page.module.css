@@ -1,0 +1,88 @@
+.registerForm{
+    width: 100%;
+    height: 100vh;
+    background-color: var(--main-color);
+    display: flex; 
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 20px;
+}
+.form{
+    width: 450px;
+    min-height: 250px;
+    /* background-color: gray; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 20px;
+    background-color: var(--eleman-color);
+    border-radius: 15px;
+    border: 1px solid var(--border-color);
+    padding: 20px 0;
+}
+.input{
+    width: 95%;
+    height: 40px;
+    background-color: var(--main-color);
+    border-radius: 5px;
+    border: 1px solid var(--border-color);
+    padding: 0 10px;
+    font-family: var(--vazir-font);
+    color: var(--text-color);
+}
+.passwordBox{
+    width: 95%;
+    height: 40px;
+    background-color: var(--main-color);
+    border: 1px solid var(--border-color);
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+}
+.passwordInput{
+    width: 90%;
+    height: 100%;  
+    background-color: inherit;  
+    border: none;
+    outline: none;
+    padding: 0 10px;
+    font-family: var(--vazir-font);
+    color: var(--text-color);
+}
+.passwordBox button{
+    width: 10%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    background-color: inherit;
+    border: none;
+    color: var(--text-color);
+    font-size: 20px;
+}
+.btns{
+    width: 95%;
+    height: 60px;
+    /* background-color: gray; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+.btn{
+    width: 100%;
+    height: 40px;
+    background-color: var(--light-color);
+    border: none;
+    border-radius: 5px;
+    font-size: 20px;
+    transition: all 0.5s;
+    font-family: var(--vazir-font);
+}
+@media (max-width: 500px) {
+    .form{
+        width: 350px;
+    }
+}

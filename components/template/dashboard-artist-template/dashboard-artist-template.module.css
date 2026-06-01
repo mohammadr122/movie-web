@@ -1,0 +1,275 @@
+.artists{
+    width: 100%;
+    min-height: calc(100% - 110px);
+    max-height: calc(100% - 110px);
+    overflow-y: auto;
+    padding: 10px 0px;
+}
+.artists::-webkit-scrollbar{
+    display: none;
+}
+.errorContainer{
+    width: 100%;
+    min-height: calc(100% - 110px);
+    max-height: calc(100% - 110px); 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.loadingContainer{
+    width: 100%;
+    min-height: calc(100% - 110px);
+    max-height: calc(100% - 110px); 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.addArtistsContainer{
+    width: 100%;
+    height: 100px;
+    /* background-color: green; */
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.title{
+    font-size: 1.7rem;
+    font-weight: bold;
+}
+.addArtistBtn{
+    width: 150px;
+    height: 55px;
+    background-color: var(--success-color);
+    font-family: var(--vazir-font);
+    font-size: 20px;
+    color: var(--text-color);
+    border-radius: 10px;
+    border: none;
+    transition: all 0.5s;
+}
+.addArtistBtn:hover{
+    box-shadow: 0px 0px 50px rgb(0, 255, 0);
+}
+.ArtistContainer{
+    width: 100%;
+    min-height: calc(100% - 100px);
+    max-height: calc(100% - 100px);
+    overflow-y: auto;
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 10px;
+    z-index: inherit;
+    align-items: start;
+    justify-content: center;
+    /* background-color: gray; */
+}
+.ArtistContainer::-webkit-scrollbar{
+    display: none;
+}
+.modal{
+    width: 100%;
+    height: 100vh;
+    position: fixed;
+    top: 0;
+    left: 0;
+    /* background-color: pink; */
+    /* background-color: #000; */
+}
+.modalScreen{
+    width: 100%;
+    height: 100%;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #00000066;
+}
+.closeModalBtn{
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    width: 60px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #00000000;
+    border: none;
+    color: var(--text-color);
+    font-size: 30px;
+    transition: all 0.5s;
+}
+.closeModalBtn:hover{
+    color: var(--light-color);
+}
+.modalForm{
+    width: 500px;
+    min-height: 250px;
+    max-height: auto;
+    background-color: var(--eleman-color);
+    border-radius: 10px;
+    border: 1px solid var(--border-color);
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    gap: 10px;
+    padding: 20px 0;
+}
+.input{
+    width: 95%;
+    min-height: 40px;
+    border-radius: 5px;
+    border: 1px solid var(--border-color);
+    background-color: var(--main-color);
+    padding: 0 10px;
+    color: var(--text-color); 
+    font-family: var(--vazir-font);
+}
+.fileInput{
+    display: none;
+}
+.fileLable{
+    width: 95%;
+    height: 40px;
+    background-color: var(--main-color);
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    border-radius: 5px;
+    border: 1px solid var(--border-color);
+    padding: 0 10px; 
+    color: rgb(79, 79, 79);
+}
+.modalForm textarea{
+    width: 95%;
+    height: 100px;
+    background-color: var(--main-color);
+    border-radius: 5px;
+    border: 1px solid var(--border-color);
+    resize: none;
+    padding: 10px;
+    color: var(--text-color);
+    font-family: var(--vazir-font);
+}
+.modalForm textarea::-webkit-scrollbar{
+    display: none;
+}
+.btns{
+    width: 95%;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: end;
+    gap: 10px;
+}
+.submitBtn ,.closeBTn{
+    width: auto;
+    padding: 0 20px;
+    height: 40px;
+    border: none;
+    border-radius: 5px;
+    font-size: 15px;
+    font-family: var(--vazir-font);
+    color: var(--text-color);
+    transition: all 0.5s;
+}
+.submitBtn{
+    background-color: var(--success-color);
+}
+
+.submitBtn:hover{
+    box-shadow: 0px 0px 50px rgb(0, 255, 0);
+}
+.closeBTn{
+    background-color: var(--danger-color);
+}
+.closeBTn:hover{
+    box-shadow: 0px 0px 50px rgb(235, 20, 1);
+}
+.fileContainer{
+    width: 95%;
+    height: 40px;
+    background-color: var(--main-color);
+    border-radius: 5px;
+    border: 1px solid var(--border-color);
+    display: flex;
+    align-items: center;
+}
+.file{
+    width: 95%;
+    height: 40px;
+    background-color: var(--main-color);
+    padding: 0;
+}
+.file::-webkit-file-upload-button{
+    width: 20%;
+    height: 100%;
+    background-color: var(--light-color);
+    border: none;
+    margin-left: 10px;
+}
+.checkBox{
+    width: 95%;
+    height: 30px;
+    /* background-color: gray; */
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    gap: 10px;
+}
+.checkBoxLabel{
+    width: 60px;
+    height: 100%;
+    background-color: var(--main-color);
+    border-radius: 15px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    /* justify-content: center; */
+    border: 1px solid var(--border-color)
+}
+.checkBoxSpan{
+    width: 25px;
+    height: 25px;
+    border-radius: 50%;
+    background-color: var(--eleman-color);
+    position: absolute;
+    /* top: auto; */
+    right: 2px;
+    transition: all 0.5s;
+}
+.checkBox input{
+    display: none;
+}
+.checkBoxLabel input:checked + .checkBoxSpan {
+    right: 30px;
+    background-color: var(--light-color);
+}
+@media (max-width: 992px) {
+    .ArtistContainer{
+        grid-template-columns: repeat(5, 1fr);
+    }
+}
+@media (max-width: 768px) {
+    .ArtistContainer{
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+@media (max-width: 586px) {
+    .ArtistContainer{
+        grid-template-columns: repeat(3, 1fr);
+    }
+    .modalForm{
+        width: 450px;
+    }
+}
+@media (max-width: 500px) {
+    .ArtistContainer{
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .modalForm{
+        width: 350px;
+    }
+}

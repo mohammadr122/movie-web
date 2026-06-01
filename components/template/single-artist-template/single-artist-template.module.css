@@ -1,0 +1,146 @@
+.singleArtistPage{
+    width: 100%;
+    min-height: calc(100vh - 210px);
+    max-height: calc(100vh - 210px);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 15px;
+    margin-bottom: 20px;
+}
+.errorContainer ,.loadingContainer{
+    width: 100%;
+    min-height: calc(100vh - 210px);
+    max-height: calc(100vh - 210px);
+    display: flex;
+    justify-content: start;
+    align-items: start;
+}
+.sideBar{
+    max-width: 18%;
+    min-width: 200px;
+    min-height: calc(100vh - 210px);
+    max-height: calc(100vh - 210px);
+    background-color: var(--eleman-color);
+    border-radius: 15px;
+    border: 1px solid var(--border-color);
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    padding: 10px 0;
+    gap: 5px;
+}
+.sideBarArtistAvatar{
+    min-height: 100px;
+    max-height: 100px;
+    aspect-ratio: 1/1;
+    border-radius: 50%;
+    background-color: var(--main-color);
+    border: 1px solid var(--border-color);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    overflow: hidden;
+}
+.sideBarArtistDescription{
+    width: 100%;
+    min-height: 150px;
+    max-height: 480px;
+    overflow-y: auto;
+    text-align: center;
+    padding: 0 10px;
+}
+.sideBarArtistDescription::-webkit-scrollbar{
+    display: none;
+}
+.content{
+    width: 82%; 
+    min-height: calc(100vh - 210px);
+    max-height: calc(100vh - 210px);
+    overflow-y: auto;
+}
+.content::-webkit-scrollbar{
+    display: none;
+}
+.artistInfo{
+    width: 100%;
+    min-height: 150px;
+    max-height: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;gap: 10px;
+    gap: 10px;
+    display: none;
+    margin-bottom: 20px;
+    /* background-color: red; */
+}
+.artistAvatar{
+    width: 100%;
+    min-height: 100px;
+    max-height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.avatar{
+    height: 100px;
+    aspect-ratio: 1/1;
+    border-radius: 50%;
+    background-color: var(--eleman-color);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid var(--border-color);
+    overflow: hidden;
+}
+.artistDescription{
+    width: 100%;
+    min-height: 150px;
+    max-height: auto;
+    text-align: center;
+}
+.artistmovies{
+    width: 100%;
+    min-height: 250px;
+    max-height: auto;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    place-items: start;
+    gap: 10px;
+    /* margin-bottom: 10px; */
+    /* background-color: red; */
+}
+.image{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.artistName{
+    text-align: center;
+    margin: 10px 0;
+}
+@media (max-width: 992px) {
+    .sideBar{
+        display: none;
+    }
+    .content{
+        width: 100%;
+    }
+    .artistInfo{
+        display: block;
+    }
+    .artistmovies{
+        grid-template-columns: repeat(4 ,1fr);
+    }
+}
+@media (max-width: 768px) {
+   .artistmovies{
+        grid-template-columns: repeat(3 ,1fr);
+    }
+}
+@media (max-width: 550px) {
+    .artistmovies{
+        grid-template-columns: repeat(2,1fr);
+    }
+}

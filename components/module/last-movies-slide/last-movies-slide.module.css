@@ -1,0 +1,28 @@
+.slider{
+    width: 100%;
+    min-height: 400px;
+    max-height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--eleman-color);
+}
+.slideItem{
+    width: 100%;
+    height: 400px;
+    /* background-color: red; */
+}
+.slideItem a {
+    width: 100%;
+    min-height: 400px;
+    max-height: 400px; 
+    text-decoration: none;
+    color: none;  
+}
+.image{
+    width: 100%;
+    min-height: 400px;
+    max-height: 400px;
+    /* object-fit: contain; */
+    object-fit: cover;
+}

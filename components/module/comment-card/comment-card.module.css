@@ -1,0 +1,46 @@
+.CommentCard{
+    width: 100%;
+    min-height: 100px;
+    height: auto;
+    background-color: var(--eleman-color);
+    border: 1px solid var(--border-color);
+    border-radius: 15px;
+    margin-bottom: 10px;
+}
+.CommentCard::-webkit-scrollbar{
+    display: none;
+}
+.authorInfo{
+    width: 100%;
+    height: 70px;
+    display: flex;
+    /* background-color: red; */
+    align-items: center;
+    border-bottom: 1px solid var(--border-color);
+    padding: 0 10px;
+    gap: 10px;
+}
+.image{
+    height: 80%;
+    aspect-ratio: 1/1;
+    background-color: var(--main-color);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    border-radius: 50%;
+    border: 1px solid var(--border-color);
+    overflow: hidden;
+}
+.image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.commentBody{
+    min-height: 200px;
+    width: 100%;
+    height: auto;
+    /* overflow-y: auto; */
+    padding: 10px; 
+}

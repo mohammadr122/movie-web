@@ -1,0 +1,102 @@
+.mainPage{
+    width: 100%;
+    min-height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.loadingContainer, .errorContainer{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.headerContainer{
+    width: 100%;
+    min-height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.lastMoveis{
+    width: 100%;
+    min-height: 400px;
+    max-height: 400px;
+    background-color: gray;
+    overflow: hidden;
+}
+.artistSlider{
+    width: 95%;
+    min-height: 150px;
+    /* background-color: red; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 15px;
+}
+.showMore{
+    width: 100%;
+    min-height: 60px;
+    /* background-color: blue; */
+    display: flex;
+    align-items: center;
+    justify-content: end;
+}
+.showMoreBtn{
+    min-width: 120px;
+    height: 40px;
+    border-radius: 5px;
+    border: 1px solid var(--light-color);
+    background-color: inherit;
+    color: var(--light-color);
+    font-size: 15px;
+    transition: all 0.5s;
+    font-family: var(--vazir-font);
+}
+.showMoreBtn:hover{
+    background-color: var(--light-color);
+    color: #000;
+}
+.slider{
+    width: 100%;
+    min-height: 90px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.movies{
+    width: 95%;
+    min-height: 350px;
+    margin-top: 40px;
+    /* background-color: gray; */
+}
+.moviesTop{
+    width: 100%;
+    min-height: 80px;
+    /* background-color: blue; */
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.title{
+    font-size: 20px;
+}
+.moviesBottom{
+    width: 100%;
+    min-height: 270px;
+    max-height: 270px;
+}
+.bottomNavBar{
+    width: 100px;
+    min-height: 100px;
+    max-height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 30px;
+}

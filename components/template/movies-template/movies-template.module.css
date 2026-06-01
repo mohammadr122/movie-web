@@ -1,0 +1,29 @@
+.MoviesContent{
+    width: 100%;
+    max-height: auto;
+    min-height: 700;
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 10px;
+    justify-content: center;
+    align-items: start;
+    padding: 20px 0;
+    margin-bottom: 40px;
+    /* background-color: red; */
+
+}
+@media (max-width: 992px) {
+    .MoviesContent{
+        grid-template-columns: repeat(4, 1fr);
+    }   
+}
+@media (max-width: 768px) {
+    .MoviesContent{
+        grid-template-columns: repeat(3, 1fr);
+    }   
+}
+@media (max-width: 500px) {
+    .MoviesContent{
+        grid-template-columns: repeat(2, 1fr);
+    }   
+}
